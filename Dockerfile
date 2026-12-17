@@ -2,7 +2,7 @@ FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    OLLAMA_HOST=[http://host.docker.internal:11434](http://host.docker.internal:11434) \
+    OLLAMA_HOST=http://host.docker.internal:11434 \
     OLLAMA_MODEL=qwen3:1.7b \
     OLLAMA_CONTEXT_LENGTH=1024 \
     LOG_LEVEL=INFO
